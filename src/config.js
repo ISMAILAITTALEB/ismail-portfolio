@@ -11,6 +11,9 @@ const trim = (value) => (typeof value === 'string' ? value.trim() : '')
 
 export const GITHUB_PROFILE_URL = 'https://github.com/ISMAILAITTALEB'
 
+export const LINKEDIN_URL =
+  'https://www.linkedin.com/in/ismail-ait-taleb-299803299/'
+
 export const CRM_LIVE_URL = trim(import.meta.env.VITE_CRM_URL)
 
 export const CRM_GITHUB_URL =

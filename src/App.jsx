@@ -2,6 +2,7 @@ import {
   CRM_GITHUB_URL,
   CRM_LIVE_URL,
   GITHUB_PROFILE_URL,
+  LINKEDIN_URL,
   PORTFOLIO_GITHUB_URL,
 } from './config.js'
 
@@ -374,9 +375,9 @@ export default function App() {
           <div className="container narrow">
             <h2 id="contact-heading">Contact</h2>
             <p>
-              The best way to reach me and see my work is through GitHub —
-              every project on this page, including this portfolio itself, is
-              public there.
+              The best way to reach me is on LinkedIn, and to see my work is
+              through GitHub — every project on this page, including this
+              portfolio itself, is public there.
             </p>
             <div className="hero-actions">
               <ExternalLink
@@ -385,6 +386,13 @@ export default function App() {
                 label="Ismail Ait taleb on GitHub (opens in a new tab)"
               >
                 github.com/ISMAILAITTALEB
+              </ExternalLink>
+              <ExternalLink
+                className="button button-secondary"
+                href={LINKEDIN_URL}
+                label="Ismail Ait taleb on LinkedIn (opens in a new tab)"
+              >
+                LinkedIn
               </ExternalLink>
               <ExternalLink
                 className="button button-secondary"

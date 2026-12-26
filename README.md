@@ -1,7 +1,10 @@
 # Ismail Ait taleb — Portfolio
 
+**Live site:** https://ismail-portfolio-dun.vercel.app
+· **Main project:** https://multi-crm-dashboard.vercel.app
+
 Personal portfolio site for **Ismail Ait taleb** ([@ISMAILAITTALEB](https://github.com/ISMAILAITTALEB)),
-built with **React + Vite** and ready to deploy on **Vercel**.
+built with **React + Vite** and deployed on **Vercel**.
 
 It presents:
 
