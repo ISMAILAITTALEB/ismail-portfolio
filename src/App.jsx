@@ -360,10 +360,6 @@ export default function App() {
           </div>
           <div className="hero-inner">
             <div className="hero-text">
-              <span className="pill">
-                <span className="pill-dot" />
-                Seeking 6-week PFE internship — Casablanca, from 18 Jan 2027
-              </span>
               <h1>
                 <span className="line">Ismail</span>
                 <span className="line"><em>Ait taleb</em></span>
