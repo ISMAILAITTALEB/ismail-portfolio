@@ -63,7 +63,6 @@ const PROJECTS = [
     tech: ['React', 'Node.js', 'WebSockets', 'Express', 'MySQL'],
     categories: ['realtime', 'fullstack'],
     demo: 'https://ismailaittaleb.github.io/flowboard-realtime/',
-    repo: 'https://github.com/ISMAILAITTALEB/flowboard-realtime',
     image: px(3184465),
     featured: true,
     badge: 'Featured · Real-Time',
@@ -76,7 +75,6 @@ const PROJECTS = [
     tech: ['Node.js', 'Express', 'MySQL', 'JWT', 'Jest'],
     categories: ['backend'],
     demo: 'https://ismailaittaleb.github.io/devtasks-rest-api/',
-    repo: 'https://github.com/ISMAILAITTALEB/devtasks-rest-api',
     image: px(546819),
   },
   {
@@ -282,9 +280,11 @@ function ProjectCard({ project, index }) {
               Live demo {Icon.external}
             </a>
           )}
-          <a className="btn btn-ghost btn-sm" href={project.repo} target="_blank" rel="noreferrer">
-            {Icon.github} GitHub
-          </a>
+          {project.repo && (
+            <a className="btn btn-ghost btn-sm" href={project.repo} target="_blank" rel="noreferrer">
+              {Icon.github} GitHub
+            </a>
+          )}
         </div>
       </div>
     </article>
@@ -477,7 +477,7 @@ export default function App() {
             <p className="eyebrow reveal">03 — Portfolio</p>
             <h2 className="reveal">Selected <em>Projects</em></h2>
             <p className="section-sub reveal">
-              Ten projects, every one public on GitHub with a live demo.
+              Eleven projects, every one with a live demo.
               Filter by technology area:
             </p>
             <div className="filters reveal" role="tablist" aria-label="Filter projects">
